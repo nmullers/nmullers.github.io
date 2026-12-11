@@ -61,12 +61,12 @@ svg{width:100%;height:auto;display:block;margin:10px 0}.ax{fill:var(--mute);font
 <nav id="tabs"><button class="tab" data-act="tab" data-tab="train">Entrenar</button><button class="tab" data-act="tab" data-tab="prog">Progreso</button></nav>
 <script>
 const G=[
-{id:'pecho',n:'Pecho',c:'--red',t:'#fff',ex:['Press banca','Press inclinado con mancuernas','Aperturas','Fondos en paralelas']},
-{id:'espalda',n:'Espalda',c:'--blue',t:'#fff',ex:['Dominadas','Remo con barra','Jalón al pecho','Peso muerto']},
-{id:'piernas',n:'Piernas',c:'--yellow',t:'#17202B',ex:['Sentadilla','Prensa','Peso muerto rumano','Extensión de cuádriceps','Curl femoral','Gemelos']},
-{id:'hombros',n:'Hombros',c:'--green',t:'#fff',ex:['Press militar','Elevaciones laterales','Pájaros']},
-{id:'brazos',n:'Brazos',c:'--white',t:'#17202B',ex:['Curl con barra','Curl martillo','Press francés','Tríceps en polea']},
-{id:'core',n:'Core',c:'--black',t:'#fff',ex:['Crunch en polea','Elevación de piernas','Rueda abdominal']}];
+{id:'pecho',n:'Pecho',c:'--red',t:'#fff',ex:['Press inclinado con mancuernas','Press banca','Aperturas','Fondos en paralelas','Flexiones']},
+{id:'espalda',n:'Espalda',c:'--blue',t:'#fff',ex:['Jalón al pecho abierto','Jalón al pecho cerrado','Remo abierto','Remo cerrado','Pull over','Dominadas']},
+{id:'piernas',n:'Piernas',c:'--yellow',t:'#17202B',ex:['Prensa','Jaca','Gemelos','Extensión de cuádriceps','Curl femoral','Peso muerto rumano','Abductores','Adductores']},
+{id:'hombros',n:'Hombros',c:'--green',t:'#fff',ex:['Press militar','Elevaciones laterales','Pájaros','Face pull','Remo al mentón','Encogimientos']},
+{id:'brazos',n:'Brazos',c:'--white',t:'#17202B',ex:['Curl biceps inclinado','Curl martillo','Predicador','Tríceps con cuerda encima de la cabeza','Triceps polea','Triceps polea supino','Triceps en banco agarre cerrado']},
+{id:'core',n:'Core',c:'--black',t:'#fff',ex:['Crunch en maquina','Elevación de piernas','Oblicuos en polea']}];
 let S={rest:90,custom:{},log:[]};
 try{const x=localStorage.getItem('marcas-gym');if(x){const p=JSON.parse(x);if(p&&Array.isArray(p.log))S=Object.assign(S,p)}}catch(e){}
 const V={tab:'train',g:null,e:null,pe:null};
